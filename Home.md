@@ -25,3 +25,4 @@ mkdir -p /mnt/hgfs
 echo '.'
 ```
 
+You need to start `/usr/local/bin/vmware-user` under X before starting your window manager. You can either do this in your Xinit/Xsession file or, if your window manager supports XDG autostart files, use `/usr/local/etc/xdg/autostart/vmware-user.desktop`.
