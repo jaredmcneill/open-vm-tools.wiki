@@ -1,5 +1,21 @@
 # open-vm-tools for NetBSD
 
+## Get the source
+
+```
+$ git clone -b netbsd https://github.com/jaredmcneill/open-vm-tools
+```
+
+## Build
+
+```
+$ cd open-vm-tools/open-vm-tools
+$ autoreconf -vif
+$ ./configure
+$ gmake
+$ sudo gmake install
+```
+
 ## Installation
 
 After building and installing VMware Tools on NetBSD, add the following to /etc/rc.local:
