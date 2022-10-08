@@ -21,9 +21,9 @@ $ sudo gmake install
 After building and installing VMware Tools on NetBSD, add the following to /etc/rc.local:
 
 ```
-echo -n 'Starting VMware Tools:'
-
 /sbin/drvctl -d vmt0 >/dev/null 2>&1
+
+echo -n 'Starting VMware Tools:'
 
 echo -n ' vmtoolsd'
 /usr/local/bin/vmtoolsd -b /var/run/vmtoolsd.pid
